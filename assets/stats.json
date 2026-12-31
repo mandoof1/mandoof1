@@ -4,27 +4,27 @@
   "stars": 29,
   "followers": 10,
   "since": "2020",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "languages": [
     {
       "name": "Python",
-      "percent": 62.6
+      "percent": 71.4
     },
     {
       "name": "Rust",
-      "percent": 18.0
+      "percent": 13.4
     },
     {
       "name": "JavaScript",
-      "percent": 11.2
+      "percent": 9.7
     },
     {
       "name": "Shell",
-      "percent": 3.8
+      "percent": 2.8
     },
     {
-      "name": "HTML",
-      "percent": 2.4
+      "name": "CSS",
+      "percent": 1.1
     }
   ]
 }
